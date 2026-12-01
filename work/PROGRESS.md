@@ -12,7 +12,7 @@ Last updated: 23/11/2026
 ## Current phase (from 23/11/2026): using the tool
 - Tool is at v2.1 (item-level "Not relevant" for table rows and questions; Layered Paper style; risk register; information sources table).
 - Kathryn is now working through the tool to (a) test it in real use and (b) record what is already in place and what is outstanding.
-- If the tool has problems, they come back here to be fixed.
+- Problems and changes found while using the tool are logged in `work/tool-issue-log.md` and fixed in one batch after the plan has been reviewed.
 - Any extra research will be done in Claude chat and uploaded to this repository; when that happens, update this file to reference it.
 
 ## Later work (on hold until the family plan is largely complete; all depend on its answers)
